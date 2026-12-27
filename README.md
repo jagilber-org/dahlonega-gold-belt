@@ -46,7 +46,7 @@ The map works without it, but the worn roads only come with the save. Same spots
 
 ## Good to know
 
-- Auto drive has not been tested on this build. It won't cross the bridges that come with the map, so its routes stop short of them.
+- Auto drive won't cross the bridges that come with the map, so its routes stop short of them. You can drive over them yourself.
 - Not tested in multiplayer.
 - Mine and mill spots come from old maps. The ones marked "?" are best guesses, and so are the looks of the stores and most of the church.
 
