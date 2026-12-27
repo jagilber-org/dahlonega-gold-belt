@@ -10,8 +10,8 @@ A map for [Dirt Digger](https://www.zirtola.com/games/dirt-digger): Dahlonega, G
 
 | File | Get it if |
 |---|---|
-| [Dahlonega_1905_v0.1.zip](https://github.com/jagilber/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_1905_v0.1.zip) (131 MB) | You want everything: the map, the save, the mod and the install steps |
-| [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_Gold_Belt.ddsave) (114 MB) | You already have the map (version 44) and the mod, and want the dirt roads, names and auto drive routes |
+| [Dahlonega_1905_v0.1.zip](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_1905_v0.1.zip) (131 MB) | You want everything: the map, the save, the mod and the install steps |
+| [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_Gold_Belt.ddsave) (114 MB) | You already have the map (version 44) and the mod, and want the dirt roads, names and auto drive routes |
 
 ## What the save adds
 
