@@ -6,6 +6,8 @@ A map for [Dirt Digger](https://www.zirtola.com/games/dirt-digger): Dahlonega, G
 
 **Version 0.1 (beta).** Tested on game 0.5.22 beta.
 
+**Now on Zirtola:** [Dahlonega Gold Belt 1905 - Town](https://www.zirtola.com/maps/8bca676e21e2). Get the map there, or in the game under MAPS. The mod and the save are below.
+
 ## Download
 
 | File | Get it if |
