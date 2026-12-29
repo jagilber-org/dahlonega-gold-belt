@@ -4,7 +4,7 @@ A map for [Dirt Digger](https://www.zirtola.com/games/dirt-digger): Dahlonega, G
 
 ![The public square and the 1836 courthouse](pictures/01-courthouse-square.jpg)
 
-**Version 0.1 (beta).** The save last loaded cleanly on game 0.5.30 beta.
+**Version 0.1.1 (beta).** Map version 46, mod version 16. Tested on game 0.5.30 beta.
 
 ## What to get
 
@@ -12,7 +12,7 @@ A map for [Dirt Digger](https://www.zirtola.com/games/dirt-digger): Dahlonega, G
 |---|---|---|
 | **1. Map** | The ground, creeks, roads and gold | [zirtola.com](https://www.zirtola.com/maps/8bca676e21e2), or in the game: MODS & MAPS > Maps |
 | **2. Mod** | The town, the signs and the mine works. No mod, no town | In the game: MODS & MAPS > Mods > Dahlonega Historic Signs |
-| **3. Save** (optional) | Worn dirt roads, names, auto drive routes, and an old cut with machines ready to dig | [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_Gold_Belt.ddsave) (114 MB) |
+| **3. Save** (optional) | Worn dirt roads, 70 names, 17 auto drive routes, and an old cut with machines ready to dig | [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1.1/Dahlonega_Gold_Belt.ddsave) (114 MB) |
 
 **Just want to play?** Get the map and the mod, then start a new Sandbox site. You don't need the save.
 
@@ -36,7 +36,7 @@ The map works without it, but the worn roads only come with the save. Same spots
 
 Get the map and the mod first, and switch the mod on. The save won't open without the map.
 
-**1.** Download [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_Gold_Belt.ddsave). Leave it in your Downloads folder. Don't unzip or rename it.
+**1.** Download [Dahlonega_Gold_Belt.ddsave](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1.1/Dahlonega_Gold_Belt.ddsave). Leave it in your Downloads folder. Don't unzip or rename it.
 
 **2.** On the game's title screen, choose **LOAD SITE**.
 
@@ -48,23 +48,23 @@ Get the map and the mod first, and switch the mod on. The save won't open withou
 
 **4.** The site appears in your list as **Dahlonega 1905 (imported)**. Click it to load.
 
-**5.** Wait. It takes a minute or more, because every road is dug ground.
+**5.** Wait. It takes about a minute on a fast PC and longer on others, because every road is dug ground.
 
 ![The loading screen, sitting at 2 percent](pictures/12-loading.jpg)
 
 - It can sit at **2%**, and the game can freeze for 10 seconds or more. Don't close it.
 - "Chunks to go" doesn't count down to zero. That's normal too.
 
-**6.** You start in the excavator at the old cut, with a truck and a wash plant beside you.
+**6.** You start on foot at camp, in front of the notice board that shows where the gold is. The flatbed beside it is yours. The old cut, with the excavator, truck and wash plant, is about 1 km northwest: press Tab to jump between machines.
 
-![The save, loaded, at the old cut](pictures/13-loaded.jpg)
+![The save, loaded: camp, the notice board and the flatbed](pictures/13-loaded.jpg)
 
 ### If it doesn't work
 
 | What you see | Try this |
 |---|---|
 | It won't import, or says the map is missing | Install the map first, then import again |
-| "This save file is cut short or damaged" | The download didn't finish. It should be 114,419,993 bytes. Download it again |
+| "This save file is cut short or damaged" | The download didn't finish. It should be 114,346,248 bytes. Download it again |
 | No town, signs or store fronts | The mod is off. See [Turn the mod on](#turn-the-mod-on), then load the site again |
 | It never finishes, or the game closes | The save is heavy. Close other programs and try once more, or play without it: map and mod only |
 | Your money or machines are different | The game may give an imported site a fresh start on another PC. The roads and the dug ground stay |
@@ -73,7 +73,7 @@ Still stuck? [Open an issue](https://github.com/jagilber-org/dahlonega-gold-belt
 
 ### Installing from files instead
 
-[Dahlonega_1905_v0.1.zip](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1/Dahlonega_1905_v0.1.zip) (131 MB) has all three files, but the copies on Zirtola are newer.
+[Dahlonega_1905_v0.1.1.zip](https://github.com/jagilber-org/dahlonega-gold-belt/releases/download/v0.1.1/Dahlonega_1905_v0.1.1.zip) (131 MB) has all three files: map version 46, mod version 16 and the save.
 
 - **Map:** NEW SITE > SANDBOX > OPEN MAPS FOLDER. Copy the .ddmap there, then IMPORT NEW MAPS.
 - **Mod:** copy dahlonega_historic.zip to `Documents\Dirt Digger\Mods`. Leave it zipped.
@@ -83,7 +83,7 @@ Still stuck? [Open an issue](https://github.com/jagilber-org/dahlonega-gold-belt
 - 15 named mines, 14 creeks and mining ditches, 8 company yards and the old roads
 - Gold at the old cuts, the veins and the Yahoola gravels
 - The public square with the 1836 Lumpkin County Courthouse, stores all round, and the Baptist church
-- An old cut to start at, with rusty machines and a small wash plant
+- An old cut to dig first, with rusty machines and a small wash plant
 - Washouts, slides and a bridge to build. Fixing them is up to you
 
 | | |
